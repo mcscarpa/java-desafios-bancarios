@@ -1,6 +1,6 @@
 # 🏦 Java Desafios Bancários
 
-Coleção de desafios de programação em **Java** com tema bancário, voltados para quem está começando e quer praticar os fundamentos da linguagem: leitura de entrada, strings, comparação de texto e estruturas condicionais.
+Coleção de desafios de programação em **Java** com tema bancário, voltados para quem quer praticar os fundamentos da linguagem: leitura de entrada, strings, comparação de texto e estruturas condicionais.
 
 ## 📚 Conteúdos praticados
 
